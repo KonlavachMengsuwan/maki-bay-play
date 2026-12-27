@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc" width="832" height="868" viewBox="0 0 832 868">
+<title id="title">Dinner with Chai · Seven courses at Sunset Island Pavilion</title>
+<desc id="desc">The seven-course menu flows in a zigzag from hot tea to dessert. 1. Warm Hojicha. 2. Silken Tofu. 3. Salmon and Yuzu. 4. Salmon Belly Nigiri. 5. Torched Salmon Roll. 6. Mushroom Miso. 7. Strawberry Daifuku. Chai gives his review.</desc>
+<defs>
+ <linearGradient id="bay" x2="0" y2="1"><stop stop-color="#10374b"/><stop offset="1" stop-color="#09263c"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdf80"/><stop offset="1" stop-color="#ff7c4c"/></linearGradient>
+ <linearGradient id="fish" x2="0" y2="1"><stop stop-color="#ff9662"/><stop offset="1" stop-color="#e34d3d"/></linearGradient>
+ <linearGradient id="mochi" x1="0" y1="0" x2=".32" y2="1"><stop stop-color="#fff5ed"/><stop offset=".68" stop-color="#ffcec5"/><stop offset="1" stop-color="#ec9692"/></linearGradient>
+ <linearGradient id="cup" x2="1" y2="0"><stop stop-color="#0e4554"/><stop offset=".52" stop-color="#167172"/><stop offset="1" stop-color="#11364a"/></linearGradient>
+ <pattern id="waves" width="78" height="34" patternUnits="userSpaceOnUse">
+  <g fill="#0d3648" stroke="#286271" stroke-width="2.6">
+   <path id="wave" d="M-39 0a39 39 0 0 1 78 0Zm9 0a30 30 0 0 1 60 0Zm9 0a21 21 0 0 1 42 0Zm9 0a12 12 0 0 1 24 0Z"/>
+   <use xlink:href="#wave" y="34"/><use xlink:href="#wave" x="78" y="34"/><use xlink:href="#wave" x="39" y="51"/>
+  </g>
+ </pattern>
+ <g id="plate">
+  <ellipse cx="0" cy="27" rx="58" ry="19" fill="#ecc99b"/>
+  <ellipse cx="0" cy="20" rx="58" ry="21" fill="#174259"/>
+  <ellipse cx="0" cy="16" rx="60" ry="21" fill="#23777b"/>
+  <ellipse cx="0" cy="16" rx="54" ry="16.5" fill="#155562" stroke="#ffdb83" stroke-width="2"/>
+ </g>
+ <g id="steam" fill="none" stroke="#e69848" stroke-width="3.5" stroke-linecap="round">
+  <path d="M-16 -27c-8 -9 9 -10 1 -21M0 -29c-9 -10 9 -14 0 -26M16 -27c-9 -8 8 -11 0 -19"/>
+ </g>
+ <g id="herbs">
+  <path d="M0 0q-17 1 -18 -14Q-2 -15 0 0" fill="#659132"/>
+  <path d="M0 0Q-1 -16 16 -18Q16 -3 0 0" fill="#99ba35"/>
+  <path d="M0 0Q-10 -14 -2 -22Q7 -16 0 0" fill="#357347"/>
+ </g>
+ <g id="tea">
+  <use xlink:href="#steam"/>
+  <ellipse cy="41" rx="44" ry="9" fill="#ecc99b"/>
+  <path d="M-25 30v10q25 9 50 0V30" fill="#123548"/>
+  <path d="M-39 -14Q-37 29 -28 34Q0 45 28 34Q37 29 39 -14" fill="url(#cup)"/>
+  <path d="M-36 0Q0 15 36 0M-32 26Q0 39 32 26" stroke="#ffcc5e" stroke-width="2" fill="none"/>
+  <ellipse cy="-14" rx="40" ry="14" fill="#fffae9"/>
+  <ellipse cy="-13" rx="36" ry="11" fill="#532919"/>
+  <ellipse cy="-10" rx="33" ry="8" fill="#aa5124"/>
+  <path d="M-25 -9Q-19 -14 -9 -14" stroke="#f7ad44" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <g fill="#fff5d5"><circle cy="10" r="4.3"/><circle cy="26" r="4.3"/><circle cx="-8" cy="18" r="4.3"/><circle cx="8" cy="18" r="4.3"/></g>
+  <circle cy="18" r="3.5" fill="#ff9d59"/>
+ </g>
+ <g id="tofu">
+  <use xlink:href="#plate"/>
+  <path d="M-43 -17L7 -32L44 -19V14L-5 28L-43 15Z" fill="#dfb379"/>
+  <path d="M-43 -17L-5 -3V28L-43 15Z" fill="#ffe2aa"/>
+  <path d="M-44 -17L7 -32L45 -19L-5 -3Z" fill="#fffeef" stroke="#e4bd7e" stroke-width="1.5"/>
+  <path d="M-25 -18Q-2 -30 20 -21Q32 -17 14 -14L-1 -8L-11 -10V3Q-14 9 -18 0V-12Z" fill="#b45626"/>
+  <use xlink:href="#herbs" x="-4" y="-17"/>
+  <g fill="none" stroke="#709226" stroke-width="4.5"><ellipse cx="6" cy="-19" rx="5" ry="3"/><ellipse cx="-8" cy="-14" rx="5" ry="3"/><ellipse cx="15" cy="-15" rx="4" ry="2.5"/></g>
+ </g>
+ <g id="slice">
+  <path d="M-20 8L-10 -21L13 -21Q21 -14 15 15L-7 14Z" fill="#ed6040"/>
+  <path d="M-7 14Q-6 -15 13 -21Q21 -16 16 15Z" fill="url(#fish)"/>
+  <path d="M-16 -5L-2 0L17 2M-13 -14L4 -11L17 -10" fill="none" stroke="#ffdbaa" stroke-width="3"/>
+ </g>
+ <g id="sashimi">
+  <use xlink:href="#plate"/>
+  <path d="M-51 -21Q-38 -19 -44 -36L-29 -31L-25 -48L-15 -33L-3 -38Q-3 -8 14 5Z" fill="#599640"/>
+  <use xlink:href="#slice" x="-26" y="-3"/><use xlink:href="#slice" x="-3" y="1"/><use xlink:href="#slice" x="20" y="5"/>
+  <g transform="translate(40 14) rotate(-29)">
+   <path d="M-21 -1A21 21 0 0 0 21 -1Z" fill="#ffb919"/>
+   <path d="M-16 0A16 16 0 0 0 16 0Z" fill="#ffe459" stroke="#fff5ca" stroke-width="2.5"/>
+   <path d="M-12 9L0 0V15M0 0L12 9" stroke="#fff5ca" stroke-width="2" fill="none"/>
+  </g>
+ </g>
+ <g id="nigiri">
+  <use xlink:href="#plate"/>
+  <g transform="rotate(-7)">
+   <rect x="-41" y="-6" width="82" height="29" rx="14" fill="#fff9dc"/>
+   <path d="M-40 9l4 4M-31 16l5 -2M-19 18l4 -4M-8 12l5 2M5 18l3 -4M16 12l5 2M27 18l5 -4" fill="none" stroke="#e6c496" stroke-width="3.5" stroke-linecap="round"/>
+   <path d="M-56 12Q-51 -25 -19 -28L25 -28Q51 -25 55 6Q-2 -6 -56 12" fill="url(#fish)"/>
+   <path d="M-37 7Q-34 -11 -52 5Q-40 -9 -29 -11L19 -15Q43 -16 52 4Q10 -7 -37 7" fill="#e05237"/>
+   <path d="M-25 -26Q-11 -18 -21 3M-4 -28Q10 -17 2 2M17 -28Q29 -17 25 2M-42 -16Q-36 -8 -40 6M36 -24Q44 -14 45 3" fill="none" stroke="#ffe4bf" stroke-width="5"/>
+   <path d="M-44 -6Q-24 -20 36 -15" fill="none" stroke="#ffe5c7" stroke-width="2"/>
+  </g>
+  <use xlink:href="#herbs" y="-24"/>
+ </g>
+ <g id="maki">
+  <path d="M-25 -4V15Q0 39 25 15V-4" fill="#e9c18a"/>
+  <rect x="-26" y="-23" width="52" height="44" rx="17" fill="#fffde7"/>
+  <rect x="-18" y="-16" width="36" height="31" rx="11" fill="#194843"/>
+  <rect x="-13" y="-12" width="20" height="22" rx="6" fill="#fa7349"/>
+  <path d="M7 -10L13 -5V5L5 10Z" fill="#a6c84d"/>
+  <path d="M-29 -7Q-31 -26 -12 -30Q22 -36 28 -12Q-1 -22 -29 -7Z" fill="#ef7835"/>
+  <path d="M-20 -26l8 7M-9 -30l9 9M6 -31l7 10M17 -27l5 7" stroke="#883818" stroke-width="4"/>
+ </g>
+ <g id="roll">
+  <use xlink:href="#plate"/>
+  <use xlink:href="#maki" x="-25" y="-9"/><use xlink:href="#maki" x="22" y="0"/>
+  <use xlink:href="#herbs" transform="translate(22 -28) scale(.8)"/>
+ </g>
+ <g id="soup">
+  <use xlink:href="#steam" y="1"/>
+  <ellipse cy="39" rx="51" ry="9" fill="#ecc99b"/>
+  <path d="M-25 24V37Q0 47 25 37V24" fill="#25394b"/>
+  <path d="M-54 -9Q-48 38 0 36Q48 38 54 -9Z" fill="#ac3828"/>
+  <path d="M-53 -4Q-45 33 0 31Q40 30 51 -4" fill="#db5136"/>
+  <ellipse cy="-8" rx="54" ry="18" fill="#243649"/>
+  <ellipse cy="-6" rx="49" ry="14" fill="#ea9f4d"/>
+  <g id="mushroom">
+   <path d="M-7 -4L-4 9H5L7 -4" fill="#fff3cf"/>
+   <path d="M-16 -2C-15 -22 15 -22 16 -2Q1 3 -16 -2Z" fill="#834124"/>
+   <path d="M-6 -11L4 -4M5 -12L-5 -5" stroke="#ffc685" stroke-width="2.5"/>
+  </g>
+  <use xlink:href="#mushroom" transform="translate(-24 -7) rotate(-14) scale(.84)"/>
+  <use xlink:href="#mushroom" transform="translate(22 -8) rotate(24) scale(.86)"/>
+  <g fill="#478644"><rect x="-9" y="1" width="8" height="4"/><rect x="17" y="1" width="9" height="4"/><rect x="-20" y="-7" width="7" height="5"/></g>
+ </g>
+ <g id="sweet">
+  <use xlink:href="#plate"/>
+  <path d="M-51 8Q-21 -20 41 4Q14 39 -51 8" fill="#549553"/>
+  <path d="M-45 4C-45 -43 13 -43 13 3Q9 20 -14 20Q-43 19 -45 4Z" fill="url(#mochi)"/>
+  <path d="M-15 12C-15 -42 48 -42 48 12Q48 25 17 25Q-15 25 -15 12Z" fill="url(#mochi)"/>
+  <path d="M-9 12C-9 -34 42 -34 42 12Q42 20 17 20Q-9 20 -9 12Z" fill="#812f42"/>
+  <path d="M-3 10Q-3 -6 15 -20Q35 -9 36 10Q28 17 15 17Q0 17 -3 10Z" fill="#fc4945" stroke="#fff4e8" stroke-width="3"/>
+  <path d="M7 6v3M13 0v3M24 6v3M17 -10v3M26 -2v3" stroke="#ffcd73" stroke-width="2.6" stroke-linecap="round"/>
+  <use xlink:href="#herbs" x="-19" y="-26"/>
+ </g>
+ <g id="chai">
+  <g fill="#bf6c3e" stroke="#ffb76a" stroke-width="4"><circle cx="-39" cy="-22" r="15"/><circle cx="39" cy="-22" r="15"/></g>
+  <path d="M-28 37Q3 64 28 37L9 55L29 63Q44 48 25 39Z" fill="#ffbb36"/>
+  <ellipse cy="2" rx="50" ry="45" fill="#c7743e"/>
+  <path d="M-40 -28Q-34 -57 14 -56Q41 -58 37 -31Q-6 -39 -40 -28Z" fill="#f35d43"/>
+  <path d="M-38 -30Q-18 -43 36 -39L36 -31Q-6 -35 -38 -24Z" fill="#ab3227"/>
+  <ellipse cy="21" rx="19" ry="14" fill="#ffca8c"/>
+  <path d="M-7 21q7 13 14 0M-28 6q8 -14 15 -1M13 5Q19 -8 28 6M-4 15H4L0 18Z" stroke="#522719" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g stroke="#542f21" fill="none" stroke-width="5"><circle cx="-22" cy="1" r="17"/><circle cx="22" cy="1" r="17"/><path d="M-5 3Q0 0 5 3"/></g>
+ </g>
+ <g id="arrow" fill="none" stroke="#ffc05e" stroke-linejoin="round" stroke-linecap="round" stroke-width="5.5"><path d="M-12 0H12M3 -9L12 0L3 9"/></g>
+</defs>
+<rect width="832" height="868" rx="32" fill="url(#bay)"/>
+<rect width="832" height="868" rx="32" fill="url(#waves)" opacity=".37"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+ <text x="35" y="48" font-size="21" font-weight="700" fill="#ffbe63" letter-spacing="3.4">SUNSET ISLAND PAVILION</text>
+ <text x="32" y="103" font-size="54" font-weight="800" fill="#fff8e5" letter-spacing="-1">Dinner with Chai</text>
+ <path d="M631 78a61 61 0 0 1 122 0Z" fill="url(#sun)"/>
+ <g fill="none" stroke-linecap="round"><path d="M576 78H789M620 89H731M656 100H752M686 111H716" stroke="#ffb75a" stroke-width="5"/>
+ <path d="M536 49q14 -2 23 10q8 -13 22 -13M578 29q11 -2 18 7q8 -12 17 -10M746 28q14 -2 23 10q8 -13 22 -13" stroke="#fff4dc" stroke-width="4.5"/></g>
+ <g transform="translate(24 134)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#tea" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">1</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">WELCOME</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Warm <tspan x="148" y="121">Hojicha</tspan></text>
+ </g>
+ <g transform="translate(438 134)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#tofu" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">2</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">STARTER</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Silken <tspan x="148" y="121">Tofu</tspan></text>
+ </g>
+ <g transform="translate(438 322)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#sashimi" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">3</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">SASHIMI</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Salmon <tspan x="148" y="121">and Yuzu</tspan></text>
+ </g>
+ <g transform="translate(24 322)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#nigiri" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">4</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">NIGIRI</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Salmon Belly <tspan x="148" y="121">Nigiri</tspan></text>
+ </g>
+ <g transform="translate(24 510)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#roll" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">5</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">SIGNATURE</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Torched <tspan x="148" y="121">Salmon Roll</tspan></text>
+ </g>
+ <g transform="translate(438 510)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#soup" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">6</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">BROTH</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Mushroom <tspan x="148" y="121">Miso</tspan></text>
+ </g>
+ <g transform="translate(438 698)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#fff5df"/>
+  <use xlink:href="#sweet" x="77" y="72"/>
+  <circle cx="165" cy="33" r="18" fill="#ac462d"/>
+  <text x="165" y="41" font-weight="800" text-anchor="middle" font-size="23" fill="white">7</text>
+  <text x="193" y="41" font-size="20" font-weight="700" fill="#ac462d" letter-spacing="1.25">FINISH</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#133349">Strawberry <tspan x="148" y="121">Daifuku</tspan></text>
+ </g>
+ <g transform="translate(24 698)">
+  <rect x="0" y="4" width="370" height="148" rx="22" fill="#041625" opacity=".8"/>
+  <rect width="370" height="148" rx="22" fill="#0e6565"/>
+  <use xlink:href="#chai" x="77" y="72"/>
+  <text x="149" y="41" font-size="20" font-weight="700" fill="#ffd479" letter-spacing="1.25">YOUR GUEST</text>
+  <text x="148" y="87" font-size="31" font-weight="750" letter-spacing="-.8" fill="#fff9ec">Chai’s <tspan x="148" y="121">review</tspan></text>
+ </g>
+ <use xlink:href="#arrow" transform="translate(416 208) rotate(0)"/>
+ <use xlink:href="#arrow" transform="translate(623 304) rotate(90)"/>
+ <use xlink:href="#arrow" transform="translate(416 396) rotate(180)"/>
+ <use xlink:href="#arrow" transform="translate(209 492) rotate(90)"/>
+ <use xlink:href="#arrow" transform="translate(416 584) rotate(0)"/>
+ <use xlink:href="#arrow" transform="translate(623 680) rotate(90)"/>
+ <use xlink:href="#arrow" transform="translate(416 772) rotate(180)"/>
+</g>
+</svg>
